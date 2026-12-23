@@ -1,12 +1,14 @@
 🕘️更新时间,#genre#
-2026-12-22 19:21:40,http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8
+2026-12-23 03:56:06,http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8
 
 📡卫视频道,#genre#
 湖南卫视,http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8
 北京卫视,http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8
 东南卫视,http://satellitepull.cnr.cn/live/wx32fjws/playlist.m3u8
-河南卫视,http://113.96.132.23/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=f83a6e434ff2d030dc6762810f7c25fd&wsTime=1797973584&wsSession=b426b3b83725a1a2e94ac75a-179795918471547&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168295647829026346
 山东卫视,http://satellitepull.cnr.cn/live/wxsdws/playlist.m3u8
+陕西卫视,http://stream.snrtv.com/sxbc-star-aklqJR.m3u8
 
 🈳无结果频道,#genre#
 重庆卫视,url
+河南卫视,url
+深圳卫视,url
