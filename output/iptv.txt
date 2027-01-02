@@ -1,12 +1,13 @@
 🕘️更新时间,#genre#
-2027-01-01 19:53:27,http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8
+2027-01-02 04:22:56,http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8
 
 📡卫视频道,#genre#
 湖南卫视,http://satellitepull.cnr.cn/live/wx32hunws/playlist.m3u8
 北京卫视,http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8
 东南卫视,http://satellitepull.cnr.cn/live/wx32fjws/playlist.m3u8
-河南卫视,http://59.37.89.182/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=f08e7fbfbaa8a421db736f071cef3144&wsTime=1798837593&wsSession=0cfc145a24ffc9f9ba571871-179882319367942&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168186569293129486
+河南卫视,http://113.96.132.21/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=2c06941cc4544c9eb330dd6af9092e7a&wsTime=1798869988&wsSession=dd38bbdd272c0a95a7abed74-179885558919932&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168295652905245675
 山东卫视,http://satellitepull.cnr.cn/live/wxsdws/playlist.m3u8
+陕西卫视,http://stream.snrtv.com/sxbc-star-uHJ246.m3u8
 
 🈳无结果频道,#genre#
 重庆卫视,url
